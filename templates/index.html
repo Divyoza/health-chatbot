@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Health Chatbot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family:system-ui,Arial,sans-serif;max-width:720px;margin:24px auto;padding:0 12px}
+    .card{border:1px solid #e5e7eb;border-radius:16px;padding:16px;box-shadow:0 1px 8px rgba(0,0,0,.04)}
+    .row{display:flex;gap:8px}
+    .msg{padding:10px 12px;border-radius:12px;margin:6px 0;max-width:85%}
+    .me{background:#eef2ff;align-self:flex-end}
+    .bot{background:#f3f4f6}
+    .sym-badge{display:inline-block;padding:4px 8px;border-radius:999px;background:#f1f5f9;margin:4px 6px 0 0;font-size:12px}
+    input,button{padding:10px 12px;border-radius:10px;border:1px solid #d1d5db}
+    button{cursor:pointer}
+  </style>
+</head>
+<body>
+  <h2>🩺 Health Chatbot</h2>
+  <div class="card">
+    <div id="chat"></div>
+    <div class="row">
+      <input id="text" placeholder="Type your symptoms (e.g., fever, cough, headache)" style="flex:1" />
+      <button onclick="send()">Send</button>
+    </div>
+  </div>
+
+  <p style="opacity:.7;margin-top:16px">Try clicking symptoms:</p>
+  <div id="symptoms"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
